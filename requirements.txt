@@ -1,0 +1,4 @@
+# Python dependencies for CSV analysis and Plotly figures
+pandas
+plotly
+kaleido
